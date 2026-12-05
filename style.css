@@ -49,3 +49,20 @@ body[data-theme="paper"] { background: #f2f2f2; }
   font: 13px/1.5 ui-monospace, Menlo, monospace;
 }
 #toast pre { margin-top: 8px; padding: 8px; background: #000; border-radius: 6px; white-space: pre-wrap; user-select: text; }
+
+/* Link to the animated couple page */
+#coupleLink {
+  position: fixed;
+  top: 14px;
+  right: 14px;
+  z-index: 5;
+  padding: 8px 16px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 140, 175, 0.6);
+  background: rgba(20, 8, 14, 0.7);
+  color: #ffd3df;
+  font: 14px ui-monospace, Menlo, monospace;
+  text-decoration: none;
+  transition: background 0.2s, box-shadow 0.2s;
+}
+#coupleLink:hover { background: rgba(255, 92, 140, 0.25); box-shadow: 0 0 16px rgba(255, 92, 140, 0.4); }

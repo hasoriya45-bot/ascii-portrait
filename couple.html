@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Us, in ASCII ❤️</title>
+  <link rel="stylesheet" href="couple.css" />
+</head>
+<body>
+  <header class="top">
+    <a class="back" href="index.html">← Portrait</a>
+    <h1>Us, in ASCII</h1>
+    <span class="spacer"></span>
+  </header>
+
+  <main>
+    <div class="stage">
+      <canvas id="couple" aria-label="An animated ASCII portrait of a couple who move closer, hug, and send up little hearts"></canvas>
+    </div>
+
+    <div class="controls">
+      <button id="hugBtn" type="button">Hug ❤️</button>
+      <button id="playBtn" type="button" aria-pressed="true">Pause Animation</button>
+    </div>
+
+    <p class="message">Every pixel brings us closer ❤️</p>
+  </main>
+
+  <!-- The couple photo, embedded so the page also works when opened straight from disk -->
+  <script src="couple-photo.js"></script>
+  <script src="couple.js"></script>
+</body>
+</html>

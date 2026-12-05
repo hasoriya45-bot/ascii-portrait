@@ -1,0 +1,87 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html, body { min-height: 100%; }
+body {
+  background:
+    radial-gradient(ellipse at 50% 38%, rgba(255, 92, 140, 0.13), transparent 60%),
+    radial-gradient(ellipse at 50% 110%, rgba(150, 30, 70, 0.25), transparent 55%),
+    #07050a;
+  color: #f4dfe6;
+  font-family: ui-monospace, "Cascadia Mono", Menlo, Consolas, "Courier New", monospace;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.top {
+  width: 100%;
+  max-width: 980px;
+  display: flex;
+  align-items: center;
+  padding: 14px 18px 4px;
+  gap: 12px;
+}
+.top h1 {
+  font-size: clamp(15px, 2.4vw, 20px);
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #ffb3c7;
+  text-align: center;
+  flex: 1;
+}
+.top .back, .top .spacer { width: 96px; flex-shrink: 0; }
+.top h1, .top .back { white-space: nowrap; }
+@media (max-width: 480px) { .top .back, .top .spacer { width: 70px; } .top h1 { letter-spacing: 0.06em; } }
+.top .back {
+  color: #d8a9b8;
+  text-decoration: none;
+  font-size: 13px;
+}
+.top .back:hover { color: #ffd3df; }
+
+main {
+  width: 100%;
+  max-width: 980px;
+  padding: 0 12px 28px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.stage { width: 100%; }
+#couple { display: block; width: 100%; height: auto; }
+
+.controls {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 6px;
+}
+.controls button {
+  font: inherit;
+  font-size: 15px;
+  padding: 10px 22px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 140, 175, 0.55);
+  background: rgba(255, 92, 140, 0.08);
+  color: #ffd3df;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.15s, box-shadow 0.2s;
+}
+.controls button:hover {
+  background: rgba(255, 92, 140, 0.22);
+  box-shadow: 0 0 18px rgba(255, 92, 140, 0.35);
+}
+.controls button:active { transform: scale(0.96); }
+.controls button:focus-visible { outline: 2px solid #ff8fab; outline-offset: 3px; }
+#hugBtn { background: rgba(255, 59, 92, 0.25); border-color: #ff6b8a; color: #fff; }
+
+.message {
+  margin-top: 18px;
+  font-size: clamp(14px, 2.2vw, 18px);
+  color: #ff9fb8;
+  text-shadow: 0 0 12px rgba(255, 92, 140, 0.55);
+  text-align: center;
+}
